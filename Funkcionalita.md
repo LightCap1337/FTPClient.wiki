@@ -10,6 +10,9 @@ FTP klient má velmi jednoduché UI.<br>
 Na pravé straně jsou tlačítka
 * **O krok dozadu** - Vrátí uživatele do adresáře, kde byl předtím.
 * **Nahrát soubor** - Nahraje soubor do této složky
+![UI1](https://lajtkep.dev/public/UI1.png) <br>
+![UI1](https://lajtkep.dev/public/UI1.png) <br>
+![UI1](https://lajtkep.dev/public/UI1.png) <br>
 * **Vytvořit adresář** - Vytvoří adresář v téíto složce
 <br>
 
@@ -21,10 +24,13 @@ Adresář
 * **Otevřít** - Otevře tento adresář
 * **Odstranit** - Odstraní adresář, pokud je prázdný
 <br>
+
 Soubor
 * **Jméno adresáře**
 * **Velikost**
 * **Přejmenovat** - Přejmenuje sobor
 * **Stáhnout** - Stáhne tento soubor
 * **Odstranit** - Odstraní tento soubor
+
+### Infobar
 <br>
