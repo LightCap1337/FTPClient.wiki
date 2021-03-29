@@ -9,6 +9,7 @@ FTP klient má velmi jednoduché UI.<br>
 ![UI1](https://lajtkep.dev/public/UI1.png) <br>
 Na pravé straně jsou tlačítka
 * **O krok dozadu** - Vrátí uživatele do adresáře, kde byl předtím.
+![krokDozadu](https://ctrlv.cz/shots/2021/03/30/xKJt.png) <br>
 * **Nahrát soubor** - Nahraje soubor do této složky <br>
 ![upload1](https://lajtkep.dev/public/upload01.png) <br>
 ![uploadSelect](https://lajtkep.dev/public/Untitled2.png) <br>
@@ -40,10 +41,15 @@ Adresář
 
 Soubor
 * **Jméno adresáře**
+![souborName](https://ctrlv.cz/shots/2021/03/30/kqPA.png) <br>
 * **Velikost**
+![soluborSize](https://ctrlv.cz/shots/2021/03/30/8H7q.png) <br>
 * **Přejmenovat** - Přejmenuje sobor
+![renameFile](https://ctrlv.cz/shots/2021/03/30/LBmr.png) <br>
 * **Stáhnout** - Stáhne tento soubor
+![soluborSize](https://ctrlv.cz/shots/2021/03/30/RZ5J.png) <br>
 * **Odstranit** - Odstraní tento soubor
+![soluborSize](https://ctrlv.cz/shots/2021/03/30/h6Su.png) <br>
 
 ### Infobar
 <br>
