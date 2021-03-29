@@ -25,9 +25,9 @@ Na pravé straně jsou tlačítka
 Adresář
 * **Jméno adresáře**
 * **Přejmenovat** - Přejmenuje adresář<br>
-![adresarCreateDone](https://lajtkep.dev/public/createAdresar_B41.png) <br>
-![renameDialog](https://ctrlv.cz/shots/2021/03/29/ZoPQ.png) <br>
-![renameDone](https://ctrlv.cz/shots/2021/03/29/3aAB.png) <br>
+![adresarCreateDone](https://lajtkep.dev/public/createAdresar.png) <br>
+![renameDialog](https://ctrlv.cz/shots/2021/03/29/3aAB.png) <br>
+![renameDone](https://ctrlv.cz/shots/2021/03/29/ZoPQ.png) <br>
 * **Otevřít** - Otevře tento adresář <br>
 ![otevritAdresarB4](https://ctrlv.cz/shots/2021/03/29/VTIC.png) <br>
 ![otevritAdresarAfter](https://ctrlv.cz/shots/2021/03/29/H7zy.png) <br>
