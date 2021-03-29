@@ -9,11 +9,14 @@ FTP klient má velmi jednoduché UI.<br>
 ![UI1](https://lajtkep.dev/public/UI1.png) <br>
 Na pravé straně jsou tlačítka
 * **O krok dozadu** - Vrátí uživatele do adresáře, kde byl předtím.
-* **Nahrát soubor** - Nahraje soubor do této složky
-![UI1](https://lajtkep.dev/public/UI1.png) <br>
-![UI1](https://lajtkep.dev/public/UI1.png) <br>
-![UI1](https://lajtkep.dev/public/UI1.png) <br>
-* **Vytvořit adresář** - Vytvoří adresář v téíto složce
+* **Nahrát soubor** - Nahraje soubor do této složky <br>
+![upload1](https://lajtkep.dev/public/upload01.png) <br>
+![upload2](https://lajtkep.dev/public/Untitled.png) <br>
+![upload3](https://lajtkep.dev/public/upload02.png) <br>
+* **Vytvořit adresář** - Vytvoří adresář v téíto složce <br>
+![UI1](https://lajtkep.dev/public/createAdresar_B41.png) <br>
+![UI1](https://lajtkep.dev/public/Untitled9.png) <br>
+![UI1](https://lajtkep.dev/public/createAdresar.png) <br>
 <br>
 
 ### Hlavní UI - Přehled souborů/adresářů
