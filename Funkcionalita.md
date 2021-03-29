@@ -44,10 +44,10 @@ Soubor
 ![souborName](https://ctrlv.cz/shots/2021/03/30/kqPA.png) <br>
 * **Velikost** <br>
 ![soluborSize](https://ctrlv.cz/shots/2021/03/30/8H7q.png) <br>
-* **Přejmenovat** - Přejmenuje sobor <br>
-![renameFile](https://ctrlv.cz/shots/2021/03/30/LBmr.png) <br>
 * **Stáhnout** - Stáhne tento soubor <br>
 ![soluborSize](https://ctrlv.cz/shots/2021/03/30/RZ5J.png) <br>
+* **Přejmenovat** - Přejmenuje sobor <br>
+![renameFile](https://ctrlv.cz/shots/2021/03/30/LBmr.png) <br>
 * **Odstranit** - Odstraní tento soubor <br>
 ![soluborSize](https://ctrlv.cz/shots/2021/03/30/h6Su.png) <br>
 
