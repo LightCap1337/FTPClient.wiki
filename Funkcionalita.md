@@ -1,13 +1,30 @@
-Funkcionalita
+# Funkcionalita
+## Přihlášení
+![Přihlaseni](https://lajtkep.dev/public/Untitled5.png)<br>
+Do ftp klienta se dá jednoduše přihlásit za pomoci FTP uřivatelského jména, hesla, a adresy serveru.<br>
+## Hlavní UI
+![Přihlaseni](https://lajtkep.dev/public/Untitled4.png)<br>
+FTP klient má velmi jednoduché UI.<br>
+### Hlavní UI - SidePanel
+![UI1](https://lajtkep.dev/public/UI1.png) <br>
+Na pravé straně jsou tlačítka
+* **O krok dozadu** - Vrátí uživatele do adresáře, kde byl předtím.
+* **Nahrát soubor** - Nahraje soubor do této složky
+* **Vytvořit adresář** - Vytvoří adresář v téíto složce
+<br>
 
-![Přihlaseni](https://lajtkep.dev/public/Untitled4.png) <br>
-![ay](https://lajtkep.dev/public/Untitled.png) <br>
-![ay](https://lajtkep.dev/public/Untitled1.png) <br>
-![ay](https://lajtkep.dev/public/Untitled2.png) <br>
-![ay](https://lajtkep.dev/public/Untitled3.png) <br>
-![ay](https://lajtkep.dev/public/Untitled5.png) <br>
-![ay](https://lajtkep.dev/public/Untitled6.png) <br>
-![ay](https://lajtkep.dev/public/Untitled7.png) <br>
-![ay](https://lajtkep.dev/public/Untitled8.png) <br>
-![ay](https://lajtkep.dev/public/Untitled9.png) <br>
-![ay](https://lajtkep.dev/public/Untitled10.png) <br>
+### Hlavní UI - Přehled souborů/adresářů
+![UI2](https://lajtkep.dev/public/UI2.png) <br>
+Adresář
+* **Jméno adresáře**
+* **Přejmenovat** - Přejmenuje adresář
+* **Otevřít** - Otevře tento adresář
+* **Odstranit** - Odstraní adresář, pokud je prázdný
+<br>
+Soubor
+* **Jméno adresáře**
+* **Velikost**
+* **Přejmenovat** - Přejmenuje sobor
+* **Stáhnout** - Stáhne tento soubor
+* **Odstranit** - Odstraní tento soubor
+<br>
