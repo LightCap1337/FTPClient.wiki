@@ -24,6 +24,7 @@ Na pravé straně jsou tlačítka
 ![UI2](https://lajtkep.dev/public/UI2.png) <br>
 Adresář
 * **Jméno adresáře**
+![jmenoAdresare](https://ctrlv.cz/shots/2021/03/30/KVKX.png) <br>
 * **Přejmenovat** - Přejmenuje adresář<br>
 ![adresarCreateDone](https://lajtkep.dev/public/createAdresar.png) <br>
 ![renameDialog](https://ctrlv.cz/shots/2021/03/29/3aAB.png) <br>
