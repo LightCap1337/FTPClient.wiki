@@ -25,7 +25,9 @@ Na pravé straně jsou tlačítka
 Adresář
 * **Jméno adresáře**
 * **Přejmenovat** - Přejmenuje adresář
-* **Otevřít** - Otevře tento adresář
+* **Otevřít** - Otevře tento adresář <br>
+![otevritAdresarB4](https://ctrlv.cz/shots/2021/03/29/VTIC.png) <br>
+![otevritAdresarAfter](https://ctrlv.cz/shots/2021/03/29/H7zy.png) <br>
 * **Odstranit** - Odstraní adresář, pokud je prázdný <br>
 ![adresarCreate](https://lajtkep.dev/public/createAdresar.png) <br>
 ![adresarCreateDialog](https://lajtkep.dev/public/deleteAdresar.png) <br>
