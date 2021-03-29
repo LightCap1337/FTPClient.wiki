@@ -24,7 +24,7 @@ Na pravé straně jsou tlačítka
 ### Hlavní UI - Přehled souborů/adresářů
 ![UI2](https://lajtkep.dev/public/UI2.png) <br>
 Adresář
-* **Jméno adresáře**
+* **Jméno adresáře**<br>
 ![jmenoAdresare](https://ctrlv.cz/shots/2021/03/30/KVKX.png) <br>
 * **Přejmenovat** - Přejmenuje adresář<br>
 ![adresarCreateDone](https://lajtkep.dev/public/createAdresar.png) <br>
