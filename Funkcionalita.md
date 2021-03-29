@@ -11,11 +11,12 @@ Na pravé straně jsou tlačítka
 * **O krok dozadu** - Vrátí uživatele do adresáře, kde byl předtím.
 * **Nahrát soubor** - Nahraje soubor do této složky <br>
 ![upload1](https://lajtkep.dev/public/upload01.png) <br>
+![uploadSelect](https://lajtkep.dev/public/Untitled2.png) <br>
 ![upload2](https://lajtkep.dev/public/Untitled.png) <br>
 ![upload3](https://lajtkep.dev/public/upload02.png) <br>
 * **Vytvořit adresář** - Vytvoří adresář v téíto složce <br>
 ![UI1](https://lajtkep.dev/public/createAdresar_B41.png) <br>
-![UI1](https://lajtkep.dev/public/Untitled9.png) <br>
+![UI1](https://lajtkep.dev/public/Untitled99.png) <br>
 ![UI1](https://lajtkep.dev/public/createAdresar.png) <br>
 <br>
 
@@ -25,7 +26,10 @@ Adresář
 * **Jméno adresáře**
 * **Přejmenovat** - Přejmenuje adresář
 * **Otevřít** - Otevře tento adresář
-* **Odstranit** - Odstraní adresář, pokud je prázdný
+* **Odstranit** - Odstraní adresář, pokud je prázdný <br>
+![adresarCreate](https://lajtkep.dev/public/createAdresar.png) <br>
+![adresarCreateDialog](https://lajtkep.dev/public/deleteAdresar.png) <br>
+![adresarCreateDone](https://lajtkep.dev/public/createAdresar_B41.png) <br>
 <br>
 
 Soubor
