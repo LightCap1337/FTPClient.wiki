@@ -29,7 +29,7 @@ Na pravé straně jsou tlačítka
 ![uploadSelect](https://lajtkep.dev/public/Untitled2.png) <br>
 ![upload2](https://lajtkep.dev/public/Untitled.png) <br>
 ![upload3](https://lajtkep.dev/public/upload02.png) <br>
-* **Vytvořit adresář** - Vytvoří adresář v téíto složce <br>
+* **Vytvořit adresář** - Vytvoří adresář v této složce <br>
 ![UI1](https://lajtkep.dev/public/createAdresar_B41.png) <br>
 ![UI1](https://lajtkep.dev/public/Untitled99.png) <br>
 ![UI1](https://lajtkep.dev/public/createAdresar.png) <br>
@@ -63,7 +63,7 @@ Soubor
 ![download1](https://ctrlv.cz/shots/2021/04/02/JFpk.png) <br>
 ![download2](https://ctrlv.cz/shots/2021/04/02/oal9.png) <br>
 ![download3](https://ctrlv.cz/shots/2021/04/02/3Nbz.png) <br>
-* **Přejmenovat** - Přejmenuje sobor <br>
+* **Přejmenovat** - Přejmenuje soubor <br>
 ![renameFile](https://ctrlv.cz/shots/2021/03/30/LBmr.png) <br>
 ![renameFile1](https://ctrlv.cz/shots/2021/04/02/Dv3M.png) <br>
 ![renameFile2](https://ctrlv.cz/shots/2021/04/02/BqMM.png) <br>
