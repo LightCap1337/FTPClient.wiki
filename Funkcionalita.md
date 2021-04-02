@@ -48,6 +48,9 @@ Soubor
 ![soluborSize](https://ctrlv.cz/shots/2021/03/30/RZ5J.png) <br>
 * **Přejmenovat** - Přejmenuje sobor <br>
 ![renameFile](https://ctrlv.cz/shots/2021/03/30/LBmr.png) <br>
+![renameFile1](https://ctrlv.cz/shots/2021/04/02/Dv3M.png) <br>
+![renameFile2](https://ctrlv.cz/shots/2021/04/02/BqMM.png) <br>
+![renameFile3](https://ctrlv.cz/shots/2021/04/02/hYCT.png) <br>
 * **Odstranit** - Odstraní tento soubor <br>
 ![soluborSize](https://ctrlv.cz/shots/2021/03/30/h6Su.png) <br>
 
