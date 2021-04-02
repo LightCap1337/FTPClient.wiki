@@ -14,8 +14,12 @@ Hlavní stavební kámen této aplikace, skrze tento user control se dá navigov
 Je user control, který umožňuje uživateli pracovat se soubory a adresáři
 ### LoadingOverlay
 Složí k upozornění uživatele na to, že se něco načítá
-Je schopný zobrazovat jak nekonečný loading tak i loading s progresem
-
+Je schopný zobrazovat jak nekonečný loading tak i loading s progresem<br>
+Pří 0% progresu<br>
+![lo](https://ctrlv.cz/shots/2021/04/02/Ql1K.png)<br>
+Při 30% progresu<br>
+![lo1](https://ctrlv.cz/shots/2021/04/02/FEpy.png)<br>
+Pokud progres není vyžadován je ten progressBar schovaný
 ## Pomocné třídy 
 ### FTP Helper
 Hlavní stavební kámen práce s FTP serverem.
