@@ -4,10 +4,10 @@ Naprogramovaná za pomoci technologie winForms™
 ## Formy
 ### Login Form
 Slouží pro přihlášení do aplikace. Po zadání jména a hesla se zavola FTPHelper a pokusí se přihlásit pokud je úspěšný tak se dané údaje uloží a spustí se Client Form, pokud ne vyskočí hláška a uživatel má znova možnost se přihlásit<br>
-![lf](https://ctrlv.cz/shots/2021/04/02/7nRL.png)<br>
+![cf](https://ctrlv.cz/shots/2021/04/02/2Ugi.png)<br>
 ### Client Form
 Po spuštění se naplní DirectoryView komponentou, která slouží pro výpis všech položek v adresáři<br>
-![cf](https://ctrlv.cz/shots/2021/04/02/2Ugi.png)<br>
+![lf](https://ctrlv.cz/shots/2021/04/02/7nRL.png)<br>
 ## User Controly
 ### DirectoryView
 Hlavní stavební kámen této aplikace, skrze tento user control se dá navigovat celým FTP serverem a při vytvoření se naplní DirectoryItem komponentama, které slouží k manipulaci se soubory/adresáři<br>
