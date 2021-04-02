@@ -1,7 +1,7 @@
 # Funkcionalita
 ## Přihlášení
 ![Přihlaseni](https://lajtkep.dev/public/Untitled5.png)<br>
-Do ftp klienta se dá jednoduše přihlásit za pomoci FTP uřivatelského jména, hesla, a adresy serveru.<br>
+Do ftp klienta se dá jednoduše přihlásit za pomoci FTP uživatelského jména, hesla, a adresy serveru.<br>
 ## Hlavní UI
 ![Přihlaseni](https://lajtkep.dev/public/Untitled4.png)<br>
 FTP klient má velmi jednoduché UI.<br>
