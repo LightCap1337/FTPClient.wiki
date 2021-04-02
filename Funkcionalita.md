@@ -45,7 +45,10 @@ Soubor
 * **Velikost** <br>
 ![soluborSize](https://ctrlv.cz/shots/2021/03/30/8H7q.png) <br>
 * **Stáhnout** - Stáhne tento soubor <br>
-![soluborSize](https://ctrlv.cz/shots/2021/03/30/RZ5J.png) <br>
+![download](https://ctrlv.cz/shots/2021/03/30/RZ5J.png) <br>
+![download1](https://ctrlv.cz/shots/2021/04/02/JFpk.png) <br>
+![download2](https://ctrlv.cz/shots/2021/04/02/oal9.png) <br>
+![download3](https://ctrlv.cz/shots/2021/04/02/3Nbz.png) <br>
 * **Přejmenovat** - Přejmenuje sobor <br>
 ![renameFile](https://ctrlv.cz/shots/2021/03/30/LBmr.png) <br>
 ![renameFile1](https://ctrlv.cz/shots/2021/04/02/Dv3M.png) <br>
