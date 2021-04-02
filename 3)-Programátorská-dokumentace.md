@@ -3,7 +3,7 @@ Naprogramovaná za pomoci technologie winForms™
 
 ## Formy
 ### Login Form
-Slouží pro přihlášení do aplikace. Po zadání jména a hesla se zavola FTPHelper a pokusí se přihlásit pokud je úspěšný tak se dané údaje uloží a spustí se Client Form, pokud ne vyskočí hláška a uživatel má znova možnost se přihlásit<br>
+Slouží pro přihlášení do aplikace. Po zadání jména a hesla se zavolá FTPHelper a pokusí se přihlásit, pokud je úspěšný, tak se dané údaje uloží a spustí se Client form, pokud ne vyskočí hláška a uživatel má znova možnost se přihlásit<br>
 ![cf](https://ctrlv.cz/shots/2021/04/02/2Ugi.png)<br>
 ### Client Form
 Po spuštění se naplní DirectoryView komponentou, která slouží pro výpis všech položek v adresáři<br>
@@ -14,10 +14,10 @@ Hlavní stavební kámen této aplikace, skrze tento user control se dá navigov
 ![di1](https://ctrlv.cz/shots/2021/04/02/FBLR.png)<br>
 ### DirectoryItem
 Je user control, který umožňuje uživateli pracovat se soubory a adresáři<br>
-Před inicializací je větší a po inicializace se smrskne a schová tlačítka, která k němu nepatří<br>
+Před inicializací je větší a po inicializaci se smrskne a schová tlačítka, která k němu nepatří<br>
 ![di](https://ctrlv.cz/shots/2021/04/02/vvpb.png)<br>
 ### LoadingOverlay
-Složí k upozornění uživatele na to, že se něco načítá
+Slouží k upozornění uživatele na to, že se něco načítá
 Je schopný zobrazovat jak nekonečný loading tak i loading s progresem<br>
 Pří 0% progresu<br>
 ![lo](https://ctrlv.cz/shots/2021/04/02/Ql1K.png)<br>
