@@ -5,14 +5,14 @@ Program umí
 * Navázat spojení s FTP serverem
 * Navigace adresářovou strukturou FTP serveru
 * Pracovat se soubory
- * Nahrát soubor
- * Stáhnout soubor
- * Smazat soubor
-* > Přejmenovat soubor
+* * Nahrát soubor
+* * Stáhnout soubor
+* * Smazat soubor
+* * Přejmenovat soubor
 * Pracovat se složkama
-* > Vytvořit složku
-* > Smazat složku
-* > Otevřít složku
+* * Vytvořit složku
+* * Smazat složku
+* * Otevřít složku
 ## Přihlášení
 ![Přihlaseni](https://lajtkep.dev/public/Untitled5.png)<br>
 Do ftp klienta se dá jednoduše přihlásit za pomoci FTP uživatelského jména, hesla, a adresy serveru.<br>
