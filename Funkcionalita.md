@@ -5,9 +5,9 @@ Program umí
 * Navázat spojení s FTP serverem
 * Navigace adresářovou strukturou FTP serveru
 * Pracovat se soubory
-* * Nahrát soubor
-* * Stáhnout soubor
-* * Smazat soubor
+ * Nahrát soubor
+ * Stáhnout soubor
+ * Smazat soubor
 * > Přejmenovat soubor
 * Pracovat se složkama
 * > Vytvořit složku
