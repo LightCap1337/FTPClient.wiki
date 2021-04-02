@@ -15,3 +15,13 @@ Je user control, který umožňuje uživateli pracovat se soubory a adresáři
 ### LoadingOverlay
 Složí k upozornění uživatele na to, že se něco načítá
 Je schopný zobrazovat jak nekonečný loading tak i loading s progresem
+
+## Pomocné třídy 
+### FTP Helper
+Hlavní stavební kámen práce s FTP serverem.
+Metody, které můžou trvat dlouho jsou psány v tzv. Táskách, aby se zamezilo zamrzání aplikace a také se nahlašuje progress pokud by ta akce trvala dlouho.
+![DownloadFileMEtoda](https://ctrlv.cz/shots/2021/04/02/A4iS.png)
+### Helper
+má dvě pomocné metody
+* Převod b na -> B, KB, MB, GB, TB
+* Práce s URL
