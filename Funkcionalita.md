@@ -52,7 +52,10 @@ Soubor
 ![renameFile2](https://ctrlv.cz/shots/2021/04/02/BqMM.png) <br>
 ![renameFile3](https://ctrlv.cz/shots/2021/04/02/hYCT.png) <br>
 * **Odstranit** - Odstraní tento soubor <br>
-![soluborSize](https://ctrlv.cz/shots/2021/03/30/h6Su.png) <br>
+![delete](https://ctrlv.cz/shots/2021/03/30/h6Su.png) <br>
+![delete1](https://ctrlv.cz/shots/2021/04/02/cGOD.png) <br>
+![delete2](https://ctrlv.cz/shots/2021/04/02/HEQH.png) <br>
+![delete3](https://ctrlv.cz/shots/2021/04/02/I0OQ.png) <br>
 
 ### Infobar
 <br>
