@@ -11,7 +11,10 @@ Po spuštění se naplní DirectoryView komponentou, která slouží pro výpis 
 ### DirectoryView
 Hlavní stavební kámen této aplikace, skrze tento user control se dá navigovat celým FTP serverem a při vytvoření se naplní DirectoryItem komponentama, které slouží k manipulaci se soubory/adresáři
 ### DirectoryItem
-Je user control, který umožňuje uživateli pracovat se soubory a adresáři
+Je user control, který umožňuje uživateli pracovat se soubory a adresáři<br>
+Před inicializací je větší a po inicializace se smrskne a schová tlačítka, která k němu nepatří<br>
+![di](https://ctrlv.cz/shots/2021/04/02/vvpb.png)<br>
+![di1](https://ctrlv.cz/shots/2021/04/02/FBLR.png)<br>
 ### LoadingOverlay
 Složí k upozornění uživatele na to, že se něco načítá
 Je schopný zobrazovat jak nekonečný loading tak i loading s progresem<br>
