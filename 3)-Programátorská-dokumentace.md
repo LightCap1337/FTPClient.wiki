@@ -23,11 +23,11 @@ Pří 0% progresu<br>
 ![lo](https://ctrlv.cz/shots/2021/04/02/Ql1K.png)<br>
 Při 30% progresu<br>
 ![lo1](https://ctrlv.cz/shots/2021/04/02/FEpy.png)<br>
-Pokud progres není vyžadován je ten progressBar schovaný
+Pokud progres není vyžadován je ten progresBar schovaný
 ## Pomocné třídy 
 ### FTP Helper
 Hlavní stavební kámen práce s FTP serverem.
-Metody, které můžou trvat dlouho jsou psány v tzv. Táskách, aby se zamezilo zamrzání aplikace a také se nahlašuje progress pokud by ta akce trvala dlouho.
+Metody, které můžou trvat dlouho jsou psány v tzv. Táskách, aby se zamezilo zamrzání aplikace a také se nahlašuje progres pokud by ta akce trvala dlouho.
 ![DownloadFileMEtoda](https://ctrlv.cz/shots/2021/04/02/A4iS.png)
 ### Helper
 má dvě pomocné metody
